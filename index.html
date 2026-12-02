@@ -140,6 +140,21 @@ section .wrap{display:flex;flex-direction:column;gap:40px}
 .foot{padding-top:24px;border-top:1px solid var(--navy-line);font-size:14px;color:#9FB2D0}
 
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.chip,.role-btn{transition:none}.btn:hover,.chip:hover,.role-btn:hover{transform:none}}
+/* articles */
+#articoli{background:var(--white);border-top:1px solid var(--line-soft)}
+.arts{display:flex;flex-wrap:wrap;gap:24px}
+.art{flex:1 1 300px;min-width:0;display:flex;flex-direction:column;background:var(--paper);border:1px solid var(--line);border-radius:20px;overflow:hidden;text-decoration:none;color:var(--ink);transition:transform .15s ease}
+.art:hover{transform:translateY(-2px)}
+.art img{display:block;width:100%;height:auto;aspect-ratio:1200/627;object-fit:cover;background:var(--navy)}
+.art .b{display:flex;flex-direction:column;gap:10px;padding:22px 24px 24px;flex:1}
+.art .d{font:400 12.5px/1.4 var(--f-mono);letter-spacing:.04em;color:var(--muted)}
+.art h3{font:700 20px/1.25 var(--f-display);letter-spacing:-.005em;text-wrap:balance}
+.art p{color:var(--ink-2);font-size:15.5px}
+.art .go{margin-top:auto;padding-top:6px;font-weight:600;color:var(--accent)}
+.arts-cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-out{border:1.5px solid var(--ctl-line);color:var(--ink)}
+@media (prefers-reduced-motion:reduce){.art{transition:none}.art:hover{transform:none}}
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-8NY2K4EDQX"></script>
@@ -159,6 +174,7 @@ gtag('js',new Date());gtag('config','G-8NY2K4EDQX');
         <a href="#competenze">Competenze</a>
         <a href="#ambiti">Ambiti</a>
         <a href="#formazione">Formazione</a>
+        <a href="#articoli">Articoli</a>
         <a href="#contatti">Contatti</a>
       </div>
     </nav>
@@ -282,6 +298,34 @@ gtag('js',new Date());gtag('config','G-8NY2K4EDQX');
         <div class="row"><span class="y">2016</span><div><b>Laurea Magistrale in Economia e Politiche Pubbliche</b><span>Università di Modena e Reggio Emilia</span></div></div>
         <div class="row"><span class="y">2014</span><div><b>Laurea Triennale in Economia e Finanza</b><span>Università del Salento</span></div></div>
       </div>
+    </div>
+  </div>
+</section>
+
+<section id="articoli">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Articoli</span>
+      <h2>Ultimi articoli su LinkedIn</h2>
+      <p class="lead">Scrivo di garanzie negli appalti, polizze per le costruzioni e rapporti bancari: note pratiche per imprese e professionisti.</p>
+    </div>
+    <div class="arts">
+      <a class="art" href="https://www.linkedin.com/pulse/garanzia-definitiva-quanto-pesa-il-ribasso-offerto-gara-daniele-pol-d60jf/" target="_blank" rel="noopener">
+        <img src="articoli/03.jpg" alt="" width="800" height="418" loading="lazy">
+        <div class="b"><span class="d">2 dicembre 2026</span><h3>Garanzia definitiva: quanto pesa il ribasso offerto in gara</h3><p>Il ribasso offerto in gara incide direttamente sull'importo della garanzia definitiva: ecco come calcolarlo prima di presentare l'offerta.</p><span class="go">Leggi su LinkedIn →</span></div>
+      </a>
+      <a class="art" href="https://www.linkedin.com/pulse/garanzia-provvisoria-quanto-vale-e-come-ridurla-modo-legittimo-pol-7ch9f/" target="_blank" rel="noopener">
+        <img src="articoli/02.jpg" alt="" width="800" height="418" loading="lazy">
+        <div class="b"><span class="d">30 novembre 2026</span><h3>Garanzia provvisoria: quanto vale e come ridurla in modo legittimo</h3><p>La prima garanzia che un'impresa incontra in gara: a cosa serve, quanto vale e quali riduzioni sono ammesse.</p><span class="go">Leggi su LinkedIn →</span></div>
+      </a>
+      <a class="art" href="https://www.linkedin.com/pulse/fideiussioni-false-negli-appalti-tre-controlli-da-fare-daniele-pol-k7fbf/" target="_blank" rel="noopener">
+        <img src="articoli/01.jpg" alt="" width="800" height="418" loading="lazy">
+        <div class="b"><span class="d">27 novembre 2026</span><h3>Fideiussioni false negli appalti: tre controlli da fare prima di consegnarla</h3><p>Una garanzia non valida può costare l'esclusione dalla gara. Tre controlli rapidi per difendersi.</p><span class="go">Leggi su LinkedIn →</span></div>
+      </a>
+    </div>
+    <div class="arts-cta">
+      <a class="btn btn-navy" href="https://www.linkedin.com/in/poldaniele/recent-activity/articles/" target="_blank" rel="noopener">Tutti gli articoli</a>
+      <a class="btn btn-out" href="https://www.linkedin.com/in/poldaniele/" target="_blank" rel="noopener">Seguimi su LinkedIn</a>
     </div>
   </div>
 </section>
